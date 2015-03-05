@@ -1,0 +1,2 @@
+## Log in with Google+
+Creating an account is easy, all you have to do is log in with Google+. Don't have a Google+ account? That's easy! Head on over to [Google+](https://plus.google.com/) and create an account!
