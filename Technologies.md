@@ -1,5 +1,17 @@
 # Technologies used to help us develop this app:
 
+## [three.js](http://threejs.org/)
+A JavaScript 3D Library which makes WebGL simpler.
+
+## [socket.io](http://socket.io/)
+Real-time bidirectional event-based communication.
+
+## [Angular](https://angularjs.org/)
+An open-source web application framework maintained by Google and a community of individual developers.
+
+## [Famo.us](http://famo.us/)
+JavaScript framework that helps create smooth, complex UIs for any screen.
+
 ## [MadEye](https://madeye.io/)
 A collaborative web editor backed by your filesystem.
 
@@ -22,9 +34,6 @@ Authentication middleware for Node.js.
 ## [Node](http://nodejs.org/)
 A platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications.
 
-## [Angular](https://angularjs.org/)
-An open-source web application framework maintained by Google and a community of individual developers.
-
 ## [NPM](https://www.npmjs.com/)
 The package manager for node.
 
@@ -34,5 +43,3 @@ Bower offers a generic, unopinionated solution to the problem of front-end packa
 ## [Nodemon](http://nodemon.io/)
 Just use nodemon instead of node to run your code, and now your process will automatically restart when your code changes.
 
-## [Famo.us](http://famo.us/)
-JavaScript framework that helps create smooth, complex UIs for any screen.
